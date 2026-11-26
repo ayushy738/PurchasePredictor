@@ -1,0 +1,7 @@
+Parameter,Description
+Dataset Name,Online Shoppers Purchasing Intention
+Source,https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset
+Total Instances,12330
+Total Features,17
+Target Variable,Revenue
+Problem Type,Binary Classification

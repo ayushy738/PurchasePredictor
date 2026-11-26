@@ -1,0 +1,11 @@
+PageValues,ProductRelated,ExitRates,VisitorType,Actual,Logistic Regression,KNN,Random Forest
+0.0,2,0.1,Returning_Visitor,No Purchase,No Purchase,No Purchase,No Purchase
+0.0,18,0.05,Returning_Visitor,No Purchase,No Purchase,No Purchase,No Purchase
+0.0,39,0.023577236,Returning_Visitor,No Purchase,No Purchase,No Purchase,No Purchase
+0.0,44,0.010974434,Returning_Visitor,No Purchase,No Purchase,No Purchase,No Purchase
+0.0,8,0.027272727,Returning_Visitor,No Purchase,No Purchase,No Purchase,No Purchase
+0.0,61,0.021388889,Returning_Visitor,No Purchase,No Purchase,No Purchase,No Purchase
+0.0,36,0.017142857,Returning_Visitor,No Purchase,No Purchase,No Purchase,No Purchase
+0.0,39,0.009064449,Returning_Visitor,No Purchase,No Purchase,No Purchase,No Purchase
+0.0,29,0.040147783,Returning_Visitor,No Purchase,No Purchase,No Purchase,No Purchase
+25.7526389,10,0.022222222,New_Visitor,Purchase,No Purchase,No Purchase,Purchase

@@ -1,0 +1,19 @@
+,Data Type
+Administrative,int64
+Administrative_Duration,float64
+Informational,int64
+Informational_Duration,float64
+ProductRelated,int64
+ProductRelated_Duration,float64
+BounceRates,float64
+ExitRates,float64
+PageValues,float64
+SpecialDay,float64
+Month,str
+OperatingSystems,int64
+Browser,int64
+Region,int64
+TrafficType,int64
+VisitorType,str
+Weekend,bool
+Revenue,bool
